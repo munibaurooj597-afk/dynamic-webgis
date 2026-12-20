@@ -1,0 +1,35 @@
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+color: #222;
+background: #f4f6f8;
+}
+header {
+padding: 15px 20px;
+background: #17365d;
+color: white;
+}
+header h1 {
+margin: 0 0 8px;
+}
+header p {
+margin: 0;
+}
+main {
+padding: 15px;
+}
+#status,
+.panel {
+background: white;
+padding: 12px;
+margin-bottom: 12px;
+border-radius: 5px;
+}
+#map {
+height: 500px;
+width: 100%;
+border: 1px solid #bbb;
+}
+.panel h2 {
+margin-top: 0;
+}

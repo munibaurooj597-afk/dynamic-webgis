@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dynamic Web GIS - Rainfall Monitoring</title>
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+  >
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Rainfall Monitoring Web GIS</h1>
+    <p>Dynamic spatial data retrieved from PostgreSQL/PostGIS</p>
+  </header>
+
+  <main>
+    <div id="status">Loading monitoring stations...</div>
+    <div id="map"></div>
+    <section class="panel">
+      <h2>Monitoring Stations</h2>
+      <p id="station-count">Stations loaded: 0</p>
+      <p>
+        Demonstration data only — not an operational flood warning.
+      </p>
+    </section>
+  </main>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
